@@ -1,0 +1,13 @@
+Every ndarray carries three pieces of structural metadata:
+
+shape, a tuple giving the size of each dimension. A 1D array of length 5 has shape (5,); a 2D array with 3 rows and 4 columns has shape (3, 4).
+ndim, the number of dimensions, equal to len(shape).
+size, the total number of elements, equal to the product of every value in shape.
+arr = np.zeros((3, 4))
+arr.shape     # (3, 4)
+arr.ndim      # 2
+arr.size      # 12
+Copy
+These are always consistent: ndim == len(shape), and size equals the product of all values in shape.
+
+A 0-dimensional array (a single scalar wrapped as an ndarray) has shape (), ndim = 0, size = 1, an empty shape tuple means "no dimensions," not "no data."
