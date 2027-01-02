@@ -1,0 +1,9 @@
+This problem introduces no new concepts. It combines every topic covered in this module into one function,
+matching the "assemble" pattern used elsewhere on TrenTorch.
+
+Specifically, this requires:
+
+Choosing the correct array-creation function (np.array, np.zeros, np.arange, np.linspace) based on a given specification's "kind".
+Applying an explicit dtype when one is given.
+Reporting the resulting array's full structural metadata (shape, ndim, size, dtype).
+Re-read the earlier topics in this module if a specific requirement below is unclear.
